@@ -18,7 +18,6 @@ para crescer nas áreas que mais me fascinam.
 
 🔐 Cyber Security
 🤖 Inteligência Artificial
-🧪 QA / Testes de Software
 📊 Ciência de Dados
 
 ---
@@ -31,20 +30,28 @@ para crescer nas áreas que mais me fascinam.
 - Arquitetura e Organização de Computadores
 - Gestão de Projetos
 
+- Ciência da Computação — 2º Semestre
+- Fisica Geral
+- Algoritmos e Tecnicas de Programação
+- Modelagem de Dados
+- Lógica e Matematica Computacional
+- Algoritmos e Estrutura de Dados
+- Desenvolvimento em JavaScript
+
 ---
 
-## 🛠️ Próximos passos
+## 🛠️ Próximos passos certificados.
 
-- [ ] Python
+- [x] FUNDAMENTOS DE TI: HARDWARE E SOFTWARE - Fundação Bradesco.
+- [x] Introdução, desenvolvimento,e linguagem de programçao em Python - DIO.
 - [ ] Git avançado
-- [ ] TryHackMe (Cyber Security)
-- [ ] Primeira certificação
+
 
 ---
 
 ## 📫 Me encontre também em
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/Giovane-Obadowski)
+...
 
 ---
 
